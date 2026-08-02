@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session | LensBooking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1>LensBooking</h1>
+                </div>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#portfolio">Gallery</a></li>
+                    <li><a href="index.html#photographers">Photographers</a></li>
+                    <li><a href="booking.html">Book a Session</a></li>
+                    <li><a href="mybookings.html">My Bookings</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="booking.html" class="book-btn">Book now</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             BOOKING HERO
+        =========================================== -->
+
+        <section class="booking-hero">
+            <div class="container">
+                <div class="booking-hero-content">
+                    <span class="subtitle">Professional Photography Studio</span>
+                    <h1>Book Your Photography Session</h1>
+                    <p>
+                        Reserve your photography session in just a few minutes.
+                        Whether it's a wedding, graduation, birthday, portrait,
+                        family gathering, or corporate event, our experienced
+                        photographers are ready to capture your special moments.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#booking-form" class="btn btn-primary">Book Now</a>
+                        <a href="services.html" class="btn btn-secondary">View Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             BOOKING SECTION
+        =========================================== -->
+
+        <section class="booking">
+            <div class="container">
+                <div class="booking-container">
+                    <div class="booking-form-area">
+                        <div class="section-heading">
+                            <h2>Reserve Your Session</h2>
+                            <p>
+                                Complete the form below and we'll contact
+                                you shortly to confirm your booking.
+                            </p>
+                        </div>
+
+                        <form id="bookingForm">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                            <input type="email" id="email" placeholder="Email Address" required>
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+                            <select id="service" required>
+                                <option value="">Choose Service</option>
+                                <option>Wedding Photography</option>
+                                <option>Graduation Photography</option>
+                                <option>Portrait Session</option>
+                                <option>Family Photography</option>
+                            </select>
+
+                            <input type="date" id="date" required>
+                            <input type="time" id="time" required>
+                            <textarea id="message" placeholder="Additional Information"></textarea>
+
+                            <button type="submit">Book Session</button>
+                        </form>
+                    </div>
+
+                    <aside class="booking-sidebar">
+                        <div class="booking-card">
+                            <h3>Booking Information</h3>
+                            <ul>
+                                <li>✔ Confirmation within 24 hours</li>
+                                <li>✔ Professional photographers</li>
+                                <li>✔ Flexible scheduling</li>
+                                <li>✔ High-resolution images</li>
+                                <li>✔ Premium photo editing</li>
+                                <li>✔ Secure online booking</li>
+                            </ul>
+                        </div>
+
+                        <div class="booking-card">
+                            <h3>Studio Hours</h3>
+                            <p>Monday – Friday</p>
+                            <strong>8:00 AM – 6:00 PM</strong>
+                            <br><br>
+                            <p>Saturday</p>
+                            <strong>9:00 AM – 5:00 PM</strong>
+                            <br><br>
+                            <p>Sunday</p>
+                            <strong>Closed</strong>
+                        </div>
+
+                        <div class="booking-card">
+                            <h3>Need Help?</h3>
+                            <p>📞 +254 700 123 456</p>
+                            <p>✉ info@lensbooking.com</p>
+                            <p>📍 Nairobi, Kenya</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
